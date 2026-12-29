@@ -55,8 +55,8 @@ pnpm run deploy # build and deploy to Cloudflare (needs `npx cf auth login`)
 ## Deployment
 
 The site runs on Cloudflare Workers as the Worker `rothko-on-pennies`, at https://rop.yigitduman.com.
-`cloudflare.config.ts` declares it: custom domain rop.yigitduman.com, workers.dev off, preview URLs off. A deploy applies
-these fields, so a toggle flipped in the dashboard comes back on the next deploy unless the config agrees.
+`cloudflare.config.ts` declares it: custom domain rop.yigitduman.com, workers.dev off, preview URLs off. A deploy
+applies these fields, so a toggle flipped in the dashboard comes back on the next deploy unless the config agrees.
 
 Workers Builds deploys every push to master: root directory `frontend`, no build command, deploy command
 `pnpm run deploy`, preview builds off, `NODE_VERSION` 24. `pnpm run deploy` also works by hand.
