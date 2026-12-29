@@ -15,5 +15,7 @@ overrides:
   'css-what@<8.1.0': '^8.1.0'
   'es-toolkit@<1.53.1': '^1.53.1'
   'minimatch@>=7.0.0 <11.0.8': '^11.0.8'
+  # 0.0.3, which RainbowKit pins, cannot draw a QR code with qr 0.6 and later
+  'cuer@<0.0.4': '^0.0.4'
 patchedDependencies:
   query-string@7.1.3: patches/query-string@7.1.3.patch
